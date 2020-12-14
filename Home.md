@@ -8,3 +8,5 @@ https://www.youtube.com/watch?v=A87bvZgkaOU
 
 
 But recherché : Récupération et affichage d'informations grâce à une API 
+
+Lancer le projet : php -S localhost:XXX
