@@ -13,7 +13,7 @@ Récupération et affichage d'informations grâce à une API
 
 * Le projet : 
 > Avant de lancer:
-Créer un compte et une clé API 
+> > Créer un compte et une clé API ( https://openweathermap.org/ )
 
 > Pour lancer le projet
-php -S localhost:XXX
+> > php -S localhost:XXX
