@@ -1,19 +1,16 @@
-* Outils utilisés :
+# Pour ce projet:
 
-Suivi de deux tutoriels/vidéos youtube 
+## Outils utilisés :
+* Visual Studio Code
+* Postman
 
-https://www.youtube.com/watch?v=5JHqEMGkHXY&t=2422s
-
-https://www.youtube.com/watch?v=A87bvZgkaOU
-
-
-* But recherché : 
+## * But recherché : 
 
 Récupération et affichage d'informations grâce à une API 
 
-* Le projet : 
-> Avant de lancer:
-> > Créer un compte et une clé API ( https://openweathermap.org/ )
+## Information: 
+### Pour tester le projet: 
+* il faut créer un compte et  se générer une clé API ( https://openweathermap.org/ )
 
-> Pour lancer le projet
-> > php -S localhost:XXX
+### Pour lancer le projet
+* php -S localhost:XXX
