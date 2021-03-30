@@ -4,7 +4,7 @@
 * Visual Studio Code
 * Postman
 
-## * But recherché : 
+## But recherché : 
 
 Récupération et affichage d'informations grâce à une API 
 
